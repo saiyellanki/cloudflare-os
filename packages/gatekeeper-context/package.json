@@ -21,7 +21,7 @@
     "capnweb-validate": "catalog:",
     "isomorphic-git": "^1.40.5",
     "yaml": "^2.9.0",
-    "zod": "^4.4.3"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@cloudflare/kumo": "^2.9.2",
@@ -48,7 +48,7 @@
     "react-markdown": "^10.1.0",
     "remark-gfm": "^4.0.1",
     "tailwindcss": "^4.3.3",
-    "terser": "^5.49.2",
+    "terser": "^5.51.3",
     "typescript": "catalog:",
     "vite": "catalog:",
     "vite-plugin-singlefile": "^2.3.3",
